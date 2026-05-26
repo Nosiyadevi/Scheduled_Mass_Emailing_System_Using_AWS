@@ -1,4 +1,3 @@
-# Scheduled_Mass_Emailing_System_Using_AWS
 # 🚀 Scheduled Mass Emailing System using AWS
 
 A serverless email automation system built using AWS services like **S3, Lambda, SES, EventBridge, IAM, and CloudWatch**.
